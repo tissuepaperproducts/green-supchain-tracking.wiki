@@ -1,0 +1,1 @@
+This Wiki is an online open-content collaborative document; that is, a voluntary association of individuals and groups working to develop a common resource.
